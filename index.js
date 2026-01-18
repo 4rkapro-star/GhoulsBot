@@ -12,7 +12,7 @@ const client = new Client({
 // CONFIGURACIÓN (Rellena esto)
 const TOKEN = process.env.TOKEN;     
 const CANAL_ID = '1462236620152504657';
-const PALABRAS_PROHIBIDAS = ['boludo', 'gilipollas', 'pendejo', 'gonorrea', 'hdp', 'maricon', 'nazi', 'puto', 'mierda', 'estupido'];
+const PALABRAS_PROHIBIDAS = ['boludo', 'gilipollas', 'pendejo', 'gonorrea', 'hdp', 'maricon', 'nazi', 'puto', 'mierda', 'estupido', 'p4ta', 'perra', 'puta', 'capullo', 'pederasta', 'hijo de puta'];
 client.once('ready', () => {
     console.log(`✅ ¡Bot conectado como ${client.user.tag}!`);
 });
